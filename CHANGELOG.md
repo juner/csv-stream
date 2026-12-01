@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.3
+
+- Add GitHub Actions workflow (`.github/workflows/publish.yml`) for npm Staged Publishing (`npm stage publish`) with OIDC Trusted Publishing and provenance.
+- Enable `publishConfig.provenance` in `package.json`.
+
 ## 1.0.2
 
 - Fix `parseCsv`, `parseCsvRecords`, `stringifyCsv`, and `stringifyCsvRecords` so breaking out of a `for await...of` loop early cleanly closes the source iterable without an unhandled promise rejection, and propagate errors thrown by the source iterable by aborting the underlying stream writer.
